@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>BookStore | Profile</title>
+    <link rel="stylesheet" href="css/app.css">
+</head>
+
+<body>
+    <nav class="navbar"><a class="brand" href="dashboard.html">📚 BookStore</a>
+        <div class="nav-actions"><a class="nav-text" href="orders.html">My Orders</a><a class="nav-text"
+                href="category.html">Books</a><button data-logout class="outline-btn">Logout</button></div>
+    </nav>
+    <main class="page profile-page">
+        <div class="profile-card">
+            <div class="profile-avatar">👤</div>
+            <div>
+                <h1 id="profileName">Reader</h1>
+                <p id="profileEmail">email</p>
+            </div>
+        </div>
+        <section class="form-card">
+            <h2>Profile Details</h2><label>Full Name<input id="name" type="text"></label><label>Email Address<input
+                    id="email" type="email" disabled></label><label>Phone Number<input id="phone"
+                    type="tel"></label><button id="saveProfile" class="primary">Save Changes</button>
+        </section>
+    </main>
+    <div id="toast"></div>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/profile.js"></script>
+</body>
+
+</html>

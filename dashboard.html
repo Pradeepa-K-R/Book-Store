@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>BookStore | Dashboard</title>
+    <link rel="stylesheet" href="css/app.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar"><a class="brand" href="dashboard.html">📚 BookStore</a>
+        <div class="nav-search"><input id="globalSearch" data-search
+                placeholder="Search books, authors, categories..."><button onclick="goSearch()"><i
+                    class="fa-solid fa-magnifying-glass"></i></button></div>
+        <div class="nav-actions"><button id="ordersIcon" class="icon-btn"><i
+                    class="fa-solid fa-box"></i></button><button id="cartIcon" class="icon-btn cart-link"><i
+                    class="fa-solid fa-cart-shopping"></i><b data-cart-count>0</b></button><button id="profileIcon"
+                class="icon-btn"><i class="fa-regular fa-user"></i></button></div>
+    </nav>
+    <main>
+        <section class="hero">
+            <div><span class="eyebrow">WELCOME BACK, <span id="welcomeName">READER</span></span>
+                <h1>Find your next<br><em>favorite book.</em></h1>
+                <p>Explore carefully selected books for reading, learning, building, and growing.</p><button
+                    id="exploreBtn" class="light-btn">Explore Books <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+            <div class="hero-art"><img src="Purple_Book.png" alt="image"><span></span></div>
+        </section>
+        <section class="section">
+            <div class="section-head">
+                <div>
+                    <h2>Browse Categories</h2>
+                    <p>Pick a shelf and start exploring.</p>
+                </div>
+            </div>
+            <div id="categoryGrid" class="category-grid"></div>
+        </section>
+        <section class="section">
+            <div class="section-head">
+                <div>
+                    <h2>Featured Books</h2>
+                    <p>Popular picks from our shelves.</p>
+                </div><a href="category.html">View all →</a>
+            </div>
+            <div id="featuredBooks" class="book-grid"></div>
+        </section>
+    </main>
+    <div id="toast"></div>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+
+</html>

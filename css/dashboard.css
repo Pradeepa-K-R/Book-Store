@@ -1,0 +1,342 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    
+    background-image: linear-gradient(to right, rgba(217, 255, 0, 0), rgb(46, 163, 46));
+}
+
+
+nav{
+    width:100%;
+    height:80px;
+    background:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 60px;
+    box-shadow:0 3px 15px rgba(0,0,0,.08);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#2E8B57;
+}
+
+.logo span{
+    margin-left:8px;
+}
+
+.search{
+    width:500px;
+    display:flex;
+}
+
+.search input{
+    flex:1;
+    height:48px;
+    border:1px solid #ddd;
+    border-radius:30px 0 0 30px;
+    padding-left:20px;
+    outline:none;
+    font-size:15px;
+}
+
+.search button{
+    width:60px;
+    border:none;
+    background:#2E8B57;
+    color:#fff;
+    border-radius:0 30px 30px 0;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.search button:hover{
+    background:#236b45;
+}
+
+.icons{
+    display:flex;
+    gap:25px;
+}
+
+.icons i{
+    font-size:22px;
+    color:#444;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.icons i:hover{
+    color:#2E8B57;
+    transform:scale(1.2);
+}
+
+.hero{
+    width:90%;
+    margin:50px auto;
+    background:linear-gradient(135deg,#000000,#50c878);
+    border-radius:25px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:60px;
+    color:#fff;
+}
+
+.hero .left{
+    width:50%;
+}
+
+.hero h1{
+    font-size:55px;
+    line-height:70px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:18px;
+    margin-bottom:35px;
+    line-height:30px;
+}
+
+.hero button{
+    padding:15px 35px;
+    border:none;
+    border-radius:30px;
+    background:#fff;
+    color:#2E8B57;
+    font-size:17px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.hero button:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+.hero .right{
+    width:40%;
+    display:flex;
+    justify-content:center;
+}
+
+.hero img{
+    width:350px;
+    animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-18px);
+}
+
+100%{
+transform:translateY(0);
+}
+
+}
+
+
+@media(max-width:992px){
+
+nav{
+    flex-direction:column;
+    height:auto;
+    padding:20px;
+    gap:15px;
+}
+
+.search{
+    width:100%;
+
+}
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero .left{
+   text-shadow: 10px 10px 12px rgb(228, 103, 103);
+}
+.hero .right{
+    width:100%;
+    
+}
+
+.hero h1{
+    font-size:40px;
+    line-height:50px;
+}
+
+.hero img{
+    width:250px;
+    margin-top:30px;
+}
+
+}
+
+.categories{
+
+width:90%;
+margin:auto;
+margin-top:70px;
+margin-bottom:60px;
+
+}
+
+.title{
+
+text-align:center;
+margin-bottom:40px;
+
+}
+
+.title h2{
+
+font-size:40px;
+color:#2E8B57;
+ text-shadow: 3px 3px 5px #0a0a0a;
+}
+
+.title p{
+
+margin-top:10px;
+color:#020202;
+
+}
+
+.category-container{
+
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+
+}
+
+.card{
+
+background:white;
+padding:35px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+cursor:pointer;
+transition:.4s;
+text-align:center;
+box-shadow: 5px 5px ;
+
+}
+
+.card:hover{
+
+transform:translateY(-12px);
+box-shadow:0 20px 40px rgba(0,0,0,.15);
+transform: rotate(5deg);
+
+}
+
+.icon{
+
+font-size:60px;
+margin-bottom:20px;
+
+}
+
+.card h3{
+
+font-size:24px;
+color:#333;
+
+}
+
+.card:nth-child(1){
+
+background:#FFE8E8;
+
+}
+
+.card:nth-child(2){
+
+background:#FFF4D9;
+
+}
+
+.card:nth-child(3){
+
+background:#DDF4FF;
+
+}
+
+.card:nth-child(4){
+
+background:#E6FFF2;
+
+}
+
+.card:nth-child(5){
+
+background:#EFE5FF;
+
+}
+
+.card:nth-child(6){
+
+background:#FFF1E6;
+
+}
+
+.card:nth-child(7){
+
+background:#E9F7FF;
+
+}
+
+.card:nth-child(8){
+
+background:#F3FFE8;
+
+}
+
+.card:nth-child(9){
+
+background:#FFF0FA;
+
+}
+
+@media(max-width:900px){
+
+.category-container{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:600px){
+
+.category-container{
+
+grid-template-columns:1fr;
+
+}
+
+}
+

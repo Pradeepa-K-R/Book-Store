@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>BookStore | Order Confirmed</title>
+    <link rel="stylesheet" href="css/app.css">
+</head>
+
+<body>
+    <main class="success-page">
+        <div class="success-card">
+            <div class="success-icon">✓</div><span class="eyebrow">ORDER CONFIRMED</span>
+            <h1>Thank you for your order!</h1>
+            <p>Your books are officially on their way to becoming part of your shelf.</p>
+            <div class="success-info">
+                <div><span>Order ID</span><strong id="orderId">#</strong></div>
+                <div><span>Total</span><strong id="successTotal">₹0</strong></div>
+                <div><span>Payment</span><strong id="successPayment">COD</strong></div>
+            </div>
+            <div class="success-actions"><button class="primary" onclick="location.href='orders.html'">View My
+                    Orders</button><button class="secondary" onclick="location.href='category.html'">Continue
+                    Shopping</button></div>
+        </div>
+    </main>
+    <script src="js/data.js"></script>
+    <script src="js/success.js"></script>
+</body>
+
+</html>

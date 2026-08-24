@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>BookStore | Checkout</title>
+    <link rel="stylesheet" href="css/app.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar"><a class="brand" href="dashboard.html">📚 BookStore</a>
+        <div class="nav-actions"><a class="nav-text" href="cart.html">← Back to Cart</a></div>
+    </nav>
+    <main class="page">
+        <div class="page-title">
+            <div><span class="eyebrow">FINAL STEP</span>
+                <h1>Checkout</h1>
+                <p>Securely complete your order.</p>
+            </div>
+        </div>
+        <div id="checkoutContent" class="checkout-layout">
+            <section class="form-card">
+                <h2>Delivery Details</h2><label>Full Name<input id="name" type="text"
+                        placeholder="Your name"></label><label>Phone Number<input id="phone" type="tel"
+                        placeholder="10-digit mobile number"></label><label>Delivery Address<textarea id="address"
+                        placeholder="House no., street, city, state, PIN code"></textarea></label>
+                <h2>Payment Method</h2>
+                <div class="payment-options"><label class="radio"><input type="radio" name="pay"
+                            value="Cash on Delivery" checked> <span>💵 Cash on Delivery</span></label><label
+                        class="radio"><input type="radio" name="pay" value="UPI"> <span>📱 UPI</span></label><label
+                        class="radio"><input type="radio" name="pay" value="Credit Card"> <span>💳 Credit
+                            Card</span></label></div><button class="primary full" onclick="placeOrder()">Place Order <i
+                        class="fa-solid fa-arrow-right"></i></button>
+            </section>
+            <aside class="summary">
+                <h2>Order Summary</h2>
+                <div id="summary"></div>
+                <div id="breakdown" class="breakdown"></div>
+                <div class="grand-total"><span>Total</span><strong id="total">₹0</strong></div>
+            </aside>
+        </div>
+    </main>
+    <div id="toast"></div>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/checkout.js"></script>
+</body>
+
+</html>
