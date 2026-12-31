@@ -8,8 +8,9 @@ function renderCheckout () {
     return
   }
   const u = currentUser()
-  document.getElementById('name').value = u.name || ''
-  document.getElementById('phone').value = u.phone || ''
+  document.getElementById('name').value = 'Demo Reader'
+  document.getElementById('phone').value = '0000000000'
+  document.getElementById('address').value = 'Sample delivery address (fictional)'
   document.getElementById('summary').innerHTML = items
     .map(
       b =>
