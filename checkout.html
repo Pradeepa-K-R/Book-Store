@@ -17,21 +17,21 @@
         <div class="page-title">
             <div><span class="eyebrow">FINAL STEP</span>
                 <h1>Checkout</h1>
-                <p>Securely complete your order.</p>
+                <p>Simulate an order using sample delivery details. No payment, shipment or real personal details are needed.</p>
             </div>
         </div>
         <div id="checkoutContent" class="checkout-layout">
             <section class="form-card">
-                <h2>Delivery Details</h2><label>Full Name<input id="name" type="text"
-                        placeholder="Your name"></label><label>Phone Number<input id="phone" type="tel"
-                        placeholder="10-digit mobile number"></label><label>Delivery Address<textarea id="address"
+                <h2>Delivery Details</h2><label>Full Name<input id="name" type="text" readonly
+                        placeholder="Your name"></label><label>Phone Number<input id="phone" type="tel" readonly
+                        placeholder="10-digit mobile number"></label><label>Delivery Address<textarea id="address" readonly
                         placeholder="House no., street, city, state, PIN code"></textarea></label>
                 <h2>Payment Method</h2>
                 <div class="payment-options"><label class="radio"><input type="radio" name="pay"
                             value="Cash on Delivery" checked> <span>💵 Cash on Delivery</span></label><label
                         class="radio"><input type="radio" name="pay" value="UPI"> <span>📱 UPI</span></label><label
                         class="radio"><input type="radio" name="pay" value="Credit Card"> <span>💳 Credit
-                            Card</span></label></div><button class="primary full" onclick="placeOrder()">Place Order <i
+                            Card</span></label></div><button class="primary full" onclick="placeOrder()">Place Demo Order <i
                         class="fa-solid fa-arrow-right"></i></button>
             </section>
             <aside class="summary">
