@@ -37,3 +37,9 @@ function forgotPassword () {
   saveUsers(users)
   alert('Password updated. You can login now.')
 }
+
+function demoLogin () {
+  const user = {id:'demo-bookstore', name:'Demo Reader', email:'reader@example.test', phone:'0000000000'};
+  sessionStorage.setItem('bs_currentUser', JSON.stringify(user));
+  location.href = 'dashboard.html';
+}
